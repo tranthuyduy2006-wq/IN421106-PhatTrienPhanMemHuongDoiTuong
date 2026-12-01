@@ -1,0 +1,15 @@
+D:\HK1_2026-2027\PTPMHDT\PHAN_C_LAPTRINH\EduHub.ch01\EduHub.ch01\obj\Debug\net9.0\EduHub.ch01.GeneratedMSBuildEditorConfig.editorconfig
+D:\HK1_2026-2027\PTPMHDT\PHAN_C_LAPTRINH\EduHub.ch01\EduHub.ch01\obj\Debug\net9.0\EduHub.ch01.AssemblyInfoInputs.cache
+D:\HK1_2026-2027\PTPMHDT\PHAN_C_LAPTRINH\EduHub.ch01\EduHub.ch01\obj\Debug\net9.0\EduHub.ch01.AssemblyInfo.cs
+D:\HK1_2026-2027\PTPMHDT\PHAN_C_LAPTRINH\EduHub.ch01\EduHub.ch01\obj\Debug\net9.0\EduHub.ch01.csproj.CoreCompileInputs.cache
+D:\HK1_2026-2027\PTPMHDT\PHAN_C_LAPTRINH\EduHub.ch01\EduHub.ch01\bin\Debug\net9.0\EduHub.ch01.exe
+D:\HK1_2026-2027\PTPMHDT\PHAN_C_LAPTRINH\EduHub.ch01\EduHub.ch01\bin\Debug\net9.0\EduHub.ch01.dll.config
+D:\HK1_2026-2027\PTPMHDT\PHAN_C_LAPTRINH\EduHub.ch01\EduHub.ch01\bin\Debug\net9.0\EduHub.ch01.deps.json
+D:\HK1_2026-2027\PTPMHDT\PHAN_C_LAPTRINH\EduHub.ch01\EduHub.ch01\bin\Debug\net9.0\EduHub.ch01.runtimeconfig.json
+D:\HK1_2026-2027\PTPMHDT\PHAN_C_LAPTRINH\EduHub.ch01\EduHub.ch01\bin\Debug\net9.0\EduHub.ch01.dll
+D:\HK1_2026-2027\PTPMHDT\PHAN_C_LAPTRINH\EduHub.ch01\EduHub.ch01\bin\Debug\net9.0\EduHub.ch01.pdb
+D:\HK1_2026-2027\PTPMHDT\PHAN_C_LAPTRINH\EduHub.ch01\EduHub.ch01\obj\Debug\net9.0\EduHub.ch01.dll
+D:\HK1_2026-2027\PTPMHDT\PHAN_C_LAPTRINH\EduHub.ch01\EduHub.ch01\obj\Debug\net9.0\refint\EduHub.ch01.dll
+D:\HK1_2026-2027\PTPMHDT\PHAN_C_LAPTRINH\EduHub.ch01\EduHub.ch01\obj\Debug\net9.0\EduHub.ch01.pdb
+D:\HK1_2026-2027\PTPMHDT\PHAN_C_LAPTRINH\EduHub.ch01\EduHub.ch01\obj\Debug\net9.0\EduHub.ch01.genruntimeconfig.cache
+D:\HK1_2026-2027\PTPMHDT\PHAN_C_LAPTRINH\EduHub.ch01\EduHub.ch01\obj\Debug\net9.0\ref\EduHub.ch01.dll
