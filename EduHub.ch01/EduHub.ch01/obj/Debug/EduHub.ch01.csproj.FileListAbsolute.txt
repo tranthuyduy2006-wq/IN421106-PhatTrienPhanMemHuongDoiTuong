@@ -1,2 +1,0 @@
-D:\HK1_2026-2027\PTPMHDT\PHAN_C_LAPTRINH\EduHub.ch01\EduHub.ch01\obj\Debug\EduHub.ch01.csproj.AssemblyReference.cache
-D:\HK1_2026-2027\PTPMHDT\PHAN_C_LAPTRINH\EduHub.ch01\EduHub.ch01\obj\Debug\EduHub.ch01.csproj.CoreCompileInputs.cache
