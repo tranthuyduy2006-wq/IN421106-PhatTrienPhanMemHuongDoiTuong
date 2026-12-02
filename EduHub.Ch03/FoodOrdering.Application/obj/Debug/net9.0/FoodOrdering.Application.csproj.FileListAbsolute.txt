@@ -1,0 +1,16 @@
+D:\HK1_2026-2027\PTPMHDT\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch03\FoodOrdering.Application\bin\Debug\net9.0\FoodOrdering.Application.deps.json
+D:\HK1_2026-2027\PTPMHDT\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch03\FoodOrdering.Application\bin\Debug\net9.0\FoodOrdering.Application.dll
+D:\HK1_2026-2027\PTPMHDT\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch03\FoodOrdering.Application\bin\Debug\net9.0\FoodOrdering.Application.pdb
+D:\HK1_2026-2027\PTPMHDT\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch03\FoodOrdering.Application\bin\Debug\net9.0\FoodOrdering.Domain.dll
+D:\HK1_2026-2027\PTPMHDT\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch03\FoodOrdering.Application\bin\Debug\net9.0\FoodOrdering.Domain.pdb
+D:\HK1_2026-2027\PTPMHDT\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch03\FoodOrdering.Application\obj\Debug\net9.0\FoodOrdering.Application.csproj.AssemblyReference.cache
+D:\HK1_2026-2027\PTPMHDT\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch03\FoodOrdering.Application\obj\Debug\net9.0\FoodOrdering.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\HK1_2026-2027\PTPMHDT\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch03\FoodOrdering.Application\obj\Debug\net9.0\FoodOrdering.Application.AssemblyInfoInputs.cache
+D:\HK1_2026-2027\PTPMHDT\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch03\FoodOrdering.Application\obj\Debug\net9.0\FoodOrdering.Application.AssemblyInfo.cs
+D:\HK1_2026-2027\PTPMHDT\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch03\FoodOrdering.Application\obj\Debug\net9.0\FoodOrdering.Application.csproj.CoreCompileInputs.cache
+D:\HK1_2026-2027\PTPMHDT\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch03\FoodOrdering.Application\obj\Debug\net9.0\FoodOrdering.Application.sourcelink.json
+D:\HK1_2026-2027\PTPMHDT\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch03\FoodOrdering.Application\obj\Debug\net9.0\FoodOrde.8B331AD0.Up2Date
+D:\HK1_2026-2027\PTPMHDT\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch03\FoodOrdering.Application\obj\Debug\net9.0\FoodOrdering.Application.dll
+D:\HK1_2026-2027\PTPMHDT\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch03\FoodOrdering.Application\obj\Debug\net9.0\refint\FoodOrdering.Application.dll
+D:\HK1_2026-2027\PTPMHDT\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch03\FoodOrdering.Application\obj\Debug\net9.0\FoodOrdering.Application.pdb
+D:\HK1_2026-2027\PTPMHDT\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch03\FoodOrdering.Application\obj\Debug\net9.0\ref\FoodOrdering.Application.dll

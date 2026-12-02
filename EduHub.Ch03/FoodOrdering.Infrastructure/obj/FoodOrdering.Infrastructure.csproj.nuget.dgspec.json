@@ -1,0 +1,214 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\HK1_2026-2027\\tranthuyduy2006-wq\\IN421106-PhatTrienPhanMemHuongDoiTuong\\EduHub.Ch03\\FoodOrdering.Infrastructure\\FoodOrdering.Infrastructure.csproj": {}
+  },
+  "projects": {
+    "D:\\HK1_2026-2027\\tranthuyduy2006-wq\\IN421106-PhatTrienPhanMemHuongDoiTuong\\EduHub.Ch03\\FoodOrdering.Application\\FoodOrdering.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\HK1_2026-2027\\tranthuyduy2006-wq\\IN421106-PhatTrienPhanMemHuongDoiTuong\\EduHub.Ch03\\FoodOrdering.Application\\FoodOrdering.Application.csproj",
+        "projectName": "FoodOrdering.Application",
+        "projectPath": "D:\\HK1_2026-2027\\tranthuyduy2006-wq\\IN421106-PhatTrienPhanMemHuongDoiTuong\\EduHub.Ch03\\FoodOrdering.Application\\FoodOrdering.Application.csproj",
+        "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
+        "outputPath": "D:\\HK1_2026-2027\\tranthuyduy2006-wq\\IN421106-PhatTrienPhanMemHuongDoiTuong\\EduHub.Ch03\\FoodOrdering.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\HP\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "D:\\HK1_2026-2027\\tranthuyduy2006-wq\\IN421106-PhatTrienPhanMemHuongDoiTuong\\EduHub.Ch03\\FoodOrdering.Domain\\FoodOrdering.Domain.csproj": {
+                "projectPath": "D:\\HK1_2026-2027\\tranthuyduy2006-wq\\IN421106-PhatTrienPhanMemHuongDoiTuong\\EduHub.Ch03\\FoodOrdering.Domain\\FoodOrdering.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.321/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\HK1_2026-2027\\tranthuyduy2006-wq\\IN421106-PhatTrienPhanMemHuongDoiTuong\\EduHub.Ch03\\FoodOrdering.Domain\\FoodOrdering.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\HK1_2026-2027\\tranthuyduy2006-wq\\IN421106-PhatTrienPhanMemHuongDoiTuong\\EduHub.Ch03\\FoodOrdering.Domain\\FoodOrdering.Domain.csproj",
+        "projectName": "FoodOrdering.Domain",
+        "projectPath": "D:\\HK1_2026-2027\\tranthuyduy2006-wq\\IN421106-PhatTrienPhanMemHuongDoiTuong\\EduHub.Ch03\\FoodOrdering.Domain\\FoodOrdering.Domain.csproj",
+        "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
+        "outputPath": "D:\\HK1_2026-2027\\tranthuyduy2006-wq\\IN421106-PhatTrienPhanMemHuongDoiTuong\\EduHub.Ch03\\FoodOrdering.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\HP\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.321/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\HK1_2026-2027\\tranthuyduy2006-wq\\IN421106-PhatTrienPhanMemHuongDoiTuong\\EduHub.Ch03\\FoodOrdering.Infrastructure\\FoodOrdering.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\HK1_2026-2027\\tranthuyduy2006-wq\\IN421106-PhatTrienPhanMemHuongDoiTuong\\EduHub.Ch03\\FoodOrdering.Infrastructure\\FoodOrdering.Infrastructure.csproj",
+        "projectName": "FoodOrdering.Infrastructure",
+        "projectPath": "D:\\HK1_2026-2027\\tranthuyduy2006-wq\\IN421106-PhatTrienPhanMemHuongDoiTuong\\EduHub.Ch03\\FoodOrdering.Infrastructure\\FoodOrdering.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
+        "outputPath": "D:\\HK1_2026-2027\\tranthuyduy2006-wq\\IN421106-PhatTrienPhanMemHuongDoiTuong\\EduHub.Ch03\\FoodOrdering.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\HP\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "D:\\HK1_2026-2027\\tranthuyduy2006-wq\\IN421106-PhatTrienPhanMemHuongDoiTuong\\EduHub.Ch03\\FoodOrdering.Application\\FoodOrdering.Application.csproj": {
+                "projectPath": "D:\\HK1_2026-2027\\tranthuyduy2006-wq\\IN421106-PhatTrienPhanMemHuongDoiTuong\\EduHub.Ch03\\FoodOrdering.Application\\FoodOrdering.Application.csproj"
+              },
+              "D:\\HK1_2026-2027\\tranthuyduy2006-wq\\IN421106-PhatTrienPhanMemHuongDoiTuong\\EduHub.Ch03\\FoodOrdering.Domain\\FoodOrdering.Domain.csproj": {
+                "projectPath": "D:\\HK1_2026-2027\\tranthuyduy2006-wq\\IN421106-PhatTrienPhanMemHuongDoiTuong\\EduHub.Ch03\\FoodOrdering.Domain\\FoodOrdering.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.321/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
