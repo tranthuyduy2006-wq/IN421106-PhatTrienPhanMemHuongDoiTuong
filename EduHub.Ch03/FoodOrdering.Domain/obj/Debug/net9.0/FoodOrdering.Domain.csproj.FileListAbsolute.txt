@@ -1,0 +1,12 @@
+D:\HK1_2026-2027\PTPMHDT\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch03\FoodOrdering.Domain\bin\Debug\net9.0\FoodOrdering.Domain.deps.json
+D:\HK1_2026-2027\PTPMHDT\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch03\FoodOrdering.Domain\bin\Debug\net9.0\FoodOrdering.Domain.dll
+D:\HK1_2026-2027\PTPMHDT\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch03\FoodOrdering.Domain\bin\Debug\net9.0\FoodOrdering.Domain.pdb
+D:\HK1_2026-2027\PTPMHDT\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch03\FoodOrdering.Domain\obj\Debug\net9.0\FoodOrdering.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\HK1_2026-2027\PTPMHDT\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch03\FoodOrdering.Domain\obj\Debug\net9.0\FoodOrdering.Domain.AssemblyInfoInputs.cache
+D:\HK1_2026-2027\PTPMHDT\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch03\FoodOrdering.Domain\obj\Debug\net9.0\FoodOrdering.Domain.AssemblyInfo.cs
+D:\HK1_2026-2027\PTPMHDT\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch03\FoodOrdering.Domain\obj\Debug\net9.0\FoodOrdering.Domain.csproj.CoreCompileInputs.cache
+D:\HK1_2026-2027\PTPMHDT\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch03\FoodOrdering.Domain\obj\Debug\net9.0\FoodOrdering.Domain.sourcelink.json
+D:\HK1_2026-2027\PTPMHDT\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch03\FoodOrdering.Domain\obj\Debug\net9.0\FoodOrdering.Domain.dll
+D:\HK1_2026-2027\PTPMHDT\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch03\FoodOrdering.Domain\obj\Debug\net9.0\refint\FoodOrdering.Domain.dll
+D:\HK1_2026-2027\PTPMHDT\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch03\FoodOrdering.Domain\obj\Debug\net9.0\FoodOrdering.Domain.pdb
+D:\HK1_2026-2027\PTPMHDT\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch03\FoodOrdering.Domain\obj\Debug\net9.0\ref\FoodOrdering.Domain.dll
